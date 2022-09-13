@@ -1,0 +1,22 @@
+For deprecations prior to the release of Leap 3.1 please see https://github.com/EOSIO/eos/issues/7597.
+
+## Significant notable deprecations in Leap software
+
+<!--
+😺 oh hai! empty row you can copy pasta for spacing if needed
+| | -| - | - | - | - |
+-->
+| Feature| Date of Deprecation Notice | Deprecation Announcement Link | Date of Removal | Removal Version | Alternative to Consider |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| history_plugin | 2018/08/14 | [v1.2.0](https://github.com/EOSIO/eos/releases/tag/v1.2.0) | - | Leap v3.1.0 |                      state_history_plugin, trace_api_plugin |
+| mongo_db_plugin | 2019/04/29 | [v1.8.0-rc1](https://github.com/EOSIO/eos/releases/tag/v1.8.0-rc1) | - | Leap v3.1.0 |             state_history_plugin, trace_api_plugin |
+| wabt | 2019/04/29 | - | - | Mandel v3.0.0 | EOS VM (default in 3.0+) |
+| macOS support | -| - | - | Mandel v3.0.0 | [DUNE](https://github.com/AntelopeIO/DUNE)<br>(native macOS support now best-effort) |
+| cleos wast output | - | - | - | Mandel v3.1.0 | Use external tooling (wabt etc) |
+| `/v1/chain/abi_bin_to_json`, `/v1/chain/abi_json_to_bin` | 2022/06/15 | [v3.1.0-rc1](https://github.com/eosnetworkfoundation/     mandel/releases/tag/v3.1.0-rc1) | - | TBA | Use eosjs or other client side conversion |
+| Direct YubiHSM support | pre-3.1.0 | [issue 110](https://github.com/eosnetworkfoundation/mandel/issues/110) | - | TBA | none at   current time;<br>could continue to use old keosd with feature |
+| `private-key` nodeos config | pre-1.0.0 | [notice present in 1.0.0 nodeos](https://github.com/EOSIO/eos/blob/v1.0.0/plugins/      producer_plugin/producer_plugin.cpp#L422) | - | TBA | `signature-provider` nodeos config |
+## Significant notable proposed deprecations
+
+These proposed deprecations are seeking feedback from users
+* [Require producer authority ("BP key") to be a single K1 key for each producer](https://github.com/eosnetworkfoundation/mandel/   issues/183)
