@@ -13,9 +13,9 @@ For deprecations prior to the release of Leap 3.1 please see https://github.com/
 | wabt | 2019/04/29 | - | - | Mandel v3.0.0 | EOS VM (default in 3.0+) |
 | macOS support | -| - | - | Mandel v3.0.0 | [DUNE](https://github.com/AntelopeIO/DUNE)<br>(native macOS support now best-effort) |
 | cleos wast output | - | - | - | Mandel v3.1.0 | Use external tooling (wabt etc) |
-| `/v1/chain/abi_bin_to_json`, `/v1/chain/abi_json_to_bin` | 2022/06/15 | [v3.1.0-rc1](https://github.com/eosnetworkfoundation/     mandel/releases/tag/v3.1.0-rc1) | - | TBA | Use eosjs or other client side conversion |
+| `/v1/chain/abi_bin_to_json`, `/v1/chain/abi_json_to_bin` | 2022/06/15 | [v3.1.0-rc1](https://github.com/eosnetworkfoundation/mandel/releases/tag/v3.1.0-rc1) | - | TBA | Use eosjs or other client side conversion |
 | Direct YubiHSM support | pre-3.1.0 | [issue 110](https://github.com/eosnetworkfoundation/mandel/issues/110) | - | TBA | none at   current time;<br>could continue to use old keosd with feature |
-| `private-key` nodeos config | pre-1.0.0 | [notice present in 1.0.0 nodeos](https://github.com/EOSIO/eos/blob/v1.0.0/plugins/      producer_plugin/producer_plugin.cpp#L422) | - | TBA | `signature-provider` nodeos config |
+| `private-key` nodeos config | pre-1.0.0 | [notice present in 1.0.0 nodeos](https://github.com/EOSIO/eos/blob/v1.0.0/plugins/producer_plugin/producer_plugin.cpp#L422) | - | TBA | `signature-provider` nodeos config |
 | HTTPS in nodeos and keosd | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | Reverse proxy |
 | Speculative mode | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | Head mode |
 | blocklog-util | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | leap-util |
@@ -27,4 +27,4 @@ For deprecations prior to the release of Leap 3.1 please see https://github.com/
 ## Significant notable proposed deprecations
 
 These proposed deprecations are seeking feedback from users
-* [Require producer authority ("BP key") to be a single K1 key for each producer](https://github.com/eosnetworkfoundation/mandel/   issues/183)
+* [Require producer authority ("BP key") to be a single K1 key for each producer](https://github.com/eosnetworkfoundation/mandel/issues/183)
