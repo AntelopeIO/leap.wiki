@@ -16,6 +16,14 @@ For deprecations prior to the release of Leap 3.1 please see https://github.com/
 | `/v1/chain/abi_bin_to_json`, `/v1/chain/abi_json_to_bin` | 2022/06/15 | [v3.1.0-rc1](https://github.com/eosnetworkfoundation/     mandel/releases/tag/v3.1.0-rc1) | - | TBA | Use eosjs or other client side conversion |
 | Direct YubiHSM support | pre-3.1.0 | [issue 110](https://github.com/eosnetworkfoundation/mandel/issues/110) | - | TBA | none at   current time;<br>could continue to use old keosd with feature |
 | `private-key` nodeos config | pre-1.0.0 | [notice present in 1.0.0 nodeos](https://github.com/EOSIO/eos/blob/v1.0.0/plugins/      producer_plugin/producer_plugin.cpp#L422) | - | TBA | `signature-provider` nodeos config |
+| HTTPS in nodeos and keosd | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | Reverse proxy |
+| Speculative mode | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | Head mode |
+| blocklog-util | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | leap-util |
+| trx_test_gen_plugin | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | TBA |
+| login_plugin | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | none |
+| fc repo | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | none |
+| wasm-spec-tests repo | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | none |
+
 ## Significant notable proposed deprecations
 
 These proposed deprecations are seeking feedback from users
