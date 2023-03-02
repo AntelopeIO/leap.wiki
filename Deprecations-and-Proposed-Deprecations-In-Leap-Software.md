@@ -24,7 +24,7 @@ For deprecations prior to the release of Leap 3.1 please see https://github.com/
 | fc repo | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | none |
 | wasm-spec-tests repo | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | none |
 | eosio-launcher | 2023/01/05 | [v3.2.0](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0) | - | TBA | none |
-| cleos send transaction --read-only | 2023/01/05 | [v3.2.0](https://github.com/AntelopeIO/leap/blob/48a4d871db92fa00767490994aab526f4c0db857/programs/cleos/main.cpp#L3941) | - | TBA | --dry-run |
+| cleos send transaction --read-only | 2022/11/17 | [PR 483](https://github.com/AntelopeIO/leap/pull/483) | - | TBA | --dry-run |
 
 ## Significant notable proposed deprecations
 
