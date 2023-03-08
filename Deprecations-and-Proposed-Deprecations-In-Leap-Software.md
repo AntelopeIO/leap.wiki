@@ -25,6 +25,7 @@ For deprecations prior to the release of Leap 3.1 please see https://github.com/
 | wasm-spec-tests repo | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | TBA | none |
 | eosio-launcher | 2023/01/05 | [v3.2.0](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0) | - | TBA | none |
 | cleos send transaction --read-only | 2022/11/17 | [PR 483](https://github.com/AntelopeIO/leap/pull/483) | - | TBA | --dry-run |
+| Ubuntu 18.04 support | TBA | TBA in 4.0.0 | - | TBA | Use Ubuntu 20.04+ |
 
 ## Significant notable proposed deprecations
 
