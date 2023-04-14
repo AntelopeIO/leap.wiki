@@ -14,6 +14,7 @@ For deprecations prior to the release of Leap 3.1 please see https://github.com/
 | macOS support | -| - | - | Mandel v3.0.0 | [DUNE](https://github.com/AntelopeIO/DUNE)<br>(native macOS support now best-effort) |
 | cleos wast output | - | - | - | Mandel v3.1.0 | Use external tooling (wabt etc) |
 | `/v1/chain/abi_bin_to_json`, `/v1/chain/abi_json_to_bin` | 2022/06/15 | [v3.1.0-rc1](https://github.com/eosnetworkfoundation/mandel/releases/tag/v3.1.0-rc1) | - | TBA | Use eosjs or other client side conversion |
+| `/v1/chain/send_transaction`, `/v1/chain/push_transaction`, `/v1/chain/push_transactions` | 2023/04/11 | [v4.0.0-rc3](https://github.com/eosnetworkfoundation/mandel/releases/tag/v3.1.0-rc1) | - | TBA | Use `send_transaction2` |
 | Direct YubiHSM support | pre-3.1.0 | [issue 110](https://github.com/eosnetworkfoundation/mandel/issues/110) | - | v4.0.0 | none at   current time;<br>could continue to use old keosd with feature |
 | `private-key` nodeos config | pre-1.0.0 | [notice present in 1.0.0 nodeos](https://github.com/EOSIO/eos/blob/v1.0.0/plugins/producer_plugin/producer_plugin.cpp#L422) | - | TBA | `signature-provider` nodeos config |
 | HTTPS in nodeos and keosd | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | v4.0.0 | Reverse proxy |
