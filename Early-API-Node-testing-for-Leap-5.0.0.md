@@ -23,6 +23,7 @@ By exercising these features via the following test plan, we hope to confirm the
 
 ### Prerequisites
 - OS: ubunutu 22.04
+Recommendation for early access; however earlier versions of ubunutu are supported 
 
 ## Evaluation Steps
 
@@ -34,21 +35,17 @@ By exercising these features via the following test plan, we hope to confirm the
        - chainbase size: 
        - nodeos cpu utilization:
      - Wharfkit & Wharf test suite
-       - resident memory size: 
-       - chainbase size: 
-       - nodeos cpu utilization: 
+       - correctness test: Remove mock data and re-run tests on new api node. Expect all tests should pass.
+       - note: some tests may have assumptions in mock data and fail. Failed tests will need to be reviewed.
    - Early Testing Version
-     - tag name: `API-test-v5.0-3534201ba`
+     - tag name: `TBD`
      - baseline
        - resident memory size: 
        - chainbase size: 
        - nodeos cpu utilization: 
        - Any crashes?
      - Wharfkit & Wharf test suite
-       - resident memory size: 
-       - chainbase size: 
-       - nodeos cpu utilization
-       - Any crashes?
+       - correctness test: Remove mock data and re-run tests on new api node. Expect all tests should pass.
      - during low read-only thread count test
        - nodeos cpu utilization:
        - Any crashes?
@@ -91,13 +88,13 @@ By exercising these features via the following test plan, we hope to confirm the
       1) Document in your Test Report
 
    1) Low read-only thread counts
-      1) set `read-only-threads = 64`
+      1) set `read-only-threads = 32` set `read-only-read-window-time-us = 165000`
       1) Spam network with read-only transactions (get-block, get-info)
       1) Ascertain CPU utilization
       1) Document in your Test Report
 
    1) High read-only thread counts
-      1) set `read-only-threads = 256`
+      1) set `read-only-threads = 256` set `read-only-read-window-time-us = 165000`
       1) Spam network with read-only transactions (get-block, get-info)
       1) Ascertain CPU utilization
       1) Document in your Test Report
