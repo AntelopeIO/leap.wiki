@@ -27,6 +27,8 @@ For deprecations prior to the release of Leap 3.1 please see https://github.com/
 | eosio-launcher | 2023/01/05 | [v3.2.0](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0) | - | TBA | none |
 | cleos send transaction --read-only | 2022/11/17 | [PR 483](https://github.com/AntelopeIO/leap/pull/483) | - | TBA | --dry-run |
 | Ubuntu 18.04 support | TBA | TBA in 4.0.0 | - | TBA | Use Ubuntu 20.04+ |
+| disable-subjective-p2p-billing | TBA | TBA in 45.0.0 | - | TBA | - |
+| isable-subjective-api-billing | TBA | TBA in 45.0.0 | - | TBA | - |
 
 ## Significant notable proposed deprecations
 
