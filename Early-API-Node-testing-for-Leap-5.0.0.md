@@ -91,13 +91,13 @@ Recommendation for early access; however earlier versions of ubunutu are support
       1) Document in your Test Report
 
    1) Low read-only thread counts
-      1) set `read-only-threads = 32` set `read-only-read-window-time-us = 165000`
+      1) set `read-only-threads = 32`
       1) Spam network with read-only transactions (get-block, get-info)
       1) Ascertain CPU utilization
       1) Document in your Test Report
 
    1) High read-only thread counts
-      1) set `read-only-threads = 256` set `read-only-read-window-time-us = 165000`
+      1) set `read-only-threads = 256` 
       1) Spam network with read-only transactions (get-block, get-info)
       1) Ascertain CPU utilization
       1) Document in your Test Report
@@ -121,8 +121,9 @@ Recommendation for early access; however earlier versions of ubunutu are support
 1) backup your configuration
 1) build leap from source with tag [API-test-v5.0-3534201ba](https://github.com/AntelopeIO/leap/releases/tag/API-test-v5.0-3534201ba)
 1) install updated software from build
-1) set `read-only-threads = 128`
-1) set `chain-state-db-size-mb = 34816`
+1) set `read-only-threads = 32`
+   confirm setting `read-only-read-window-time-us = 165000`
+   confirm setting `enable-account-queries = true`
 1) restore from snapshot
 
 ### Ascertain Resident Memory Size
