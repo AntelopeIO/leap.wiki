@@ -52,9 +52,6 @@ By exercising these features via the following test plan, we hope to confirm the
      - during low read-only thread count test
        - nodeos cpu utilization:
        - Any crashes?
-     - during medium read-only thread count test
-       - nodeos cpu utilization
-       - Any crashes?
      - during high read-only thread count test
        - nodeos cpu utilization
        - Any crashes?
