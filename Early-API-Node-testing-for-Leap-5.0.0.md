@@ -1,6 +1,8 @@
 # Early API Node testing for Leap 5.0.0
 Thank you for contributing to Leap Testing to ensure quality and a smooth rollout process. Leap v5.0.0 is packed with features, so we are taking several passes at testing to reduce the risks that such a large release creates.
 
+**NOTE: Due to updates Early Access Releases will need to be started from a snapshot** Starting from an existing `shared_memory.bin` will not work.
+
 ## Test Plan Overview
 For this round of testing our goal is to test read only transactions. Since read only transactions are not relevant to block producer nodes, we can test on API nodes.
 
@@ -23,6 +25,7 @@ By exercising these features via the following test plan, we hope to confirm the
 
 ### Prerequisites
 - OS: ubunutu 22.04
+- Snapshot: need to start from snapshot
 Recommendation for early access; however earlier versions of ubunutu are supported 
 
 ## Evaluation Steps
