@@ -119,7 +119,7 @@ Recommendation for early access; however earlier versions of ubunutu are support
 ### Upgrade to the Early Testing Version of Leap v5.0.0
 1) take a snapshot 
 1) backup your configuration
-1) build leap from source with tag [API-test-v5.0-3534201ba](https://github.com/AntelopeIO/leap/releases/tag/API-test-v5.0-3534201ba)
+1) build leap from source with tag [API-early-v5.0-185a13567](https://github.com/AntelopeIO/leap/releases/tag/API-early-v5.0-185a13567)
 1) install updated software from build
 1) set `read-only-threads = 32`
    confirm setting `read-only-read-window-time-us = 165000`
