@@ -126,6 +126,15 @@ Recommendation for early access; however earlier versions of ubunutu are support
    confirm setting `enable-account-queries = true`
 1) restore from snapshot
 
+### Build Instructions
+At this time only unpinned builds are tested. Follow the instructions on the [Leap Readme](https://github.com/AntelopeIO/leap), with the following modifications to pull the specified tag.
+
+- **Step 1.** `git clone https://github.com/antelopeIO/leap.git --branch API-early-v5.0-b73c28d51 --single-branch`
+- **Step 2.** Follow instructions. Do not checkout any tags. Do run `git submodule update --init --recursive`
+- **Step 3.** Follow unpinned build instructions 
+- **Step 4.** Follow instructions for testing 
+- **Step 5.** Follow instructions for installation 
+
 ### Ascertain Resident Memory Size
 - RSS: Resident Memory Size
 - VSZ: Virtual Set Size 
