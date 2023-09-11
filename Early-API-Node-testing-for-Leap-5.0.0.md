@@ -155,3 +155,17 @@ At this time only unpinned builds are tested. Follow the instructions on the [Le
 1) Make a call to `db_size` to find the current utilized space
 
 > `http://api.example.com:8888/v1/db_size/get`
+
+### Instructions Running Wharf Tests
+
+#### Prerequs
+- Node and NPM https://docs.npmjs.com/downloading-and-installing-node-js-and-npm 
+- Classic Yarn https://classic.yarnpkg.com/lang/en/docs/install/
+- Make `sudo apt install cmake` 
+
+1. Get the code `git clone https://github.com/wharfkit/antelope`
+1. Remove the mock data `rm test/data/*.json`
+1. Build by running `make`
+1. Update endpoints for testing. Change line 14 in `test/utils/mock-provider.ts` to match desired endpoint
+1. set env `export MOCK_PROVIDER=overwrite`
+1. run tests `make test`
