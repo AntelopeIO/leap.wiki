@@ -157,12 +157,14 @@ At this time only unpinned builds are tested. Follow the instructions on the [Le
 > `http://api.example.com:8888/v1/db_size/get`
 
 ### Instructions Running Wharf Tests
+Note: Many tests will fail. Not recommended to run this test suit. 
 
-#### Prerequs
+#### Prereqs 
 - Node and NPM https://docs.npmjs.com/downloading-and-installing-node-js-and-npm 
 - Classic Yarn https://classic.yarnpkg.com/lang/en/docs/install/
 - Make `sudo apt install cmake` 
 
+#### Steps to run tests
 1. Get the code `git clone https://github.com/wharfkit/antelope`
 1. Remove the mock data `rm test/data/*.json`
 1. Build by running `make`
