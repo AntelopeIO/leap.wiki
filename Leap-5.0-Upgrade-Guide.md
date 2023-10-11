@@ -20,7 +20,7 @@ Below are example steps for restarting from snapshot on ubuntu:
 The following changes to configuration are required for nodes running Leap 5+ to function correctly.
 
 ### Confirm `max-nonprivileged-inline-action-size` is not set
-As of Leap v5.0.0-rc1, node operators MUST ensure the `max-nonprivileged-inline-action-size` parameter is not set in config.ini to allow nodeos to start.
+As of Leap v5.0.0, node operators MUST ensure the `max-nonprivileged-inline-action-size` parameter is not set in config.ini to allow nodeos to start.
 
 ## Recommended Configuration Changes
 The following changes to configuration are recommended for nodes running Leap 5+
