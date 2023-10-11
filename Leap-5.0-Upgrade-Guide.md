@@ -4,17 +4,23 @@
 Deferred Transactions were previously deprecated and have been removed. No new deferred transactions may be created. Existing deferred transactions, will be blocked from executing.
 
 ## Restart from Snapshot Required
-Leap 5.0 must be restarted from a snapshot, or recovered from a full transaction sync due to structural changes to the state memory storage. The format for Snapshots remains unchanged (v6).
+nodeos 5.0 must be restarted from a snapshot, or recovered from a full transaction sync due to structural changes to the state memory storage. Snapshots from any version of nodeos may be used to start a 5.0 node.
 
 Below are example steps for restarting from snapshot on ubuntu:
-- Download Latest Release
+- Download latest release
    - Head to the [Leap Releases](https://github.com/AntelopeIO/leap/releases) to download the latest version
-- Create a New Snapshot 
+- Create a new snapshot
    - `curl -X POST http://127.0.0.1:8888/v1/producer/create_snapshot`
+   Wait until curl returns with a JSON response containing the filename of the newly created snapshot file.
+- Stop nodeos
 - Remove old package
    - `sudo apt-get remove -y leap`
-- Install new package 
-   - `apt-get install -y ./leap[-_][0-9]*.deb` 
+- Remove the `shared_memory.bin` file located in nodeos' data directory. This is the only file that needs to be removed. The data directory will be the path passed to nodeos' `--data-dir` argument, or `$HOME/local/share/eosio/nodeos/data/state` by default.
+- Install new package
+   - `apt-get install -y ./leap_5.0.0_amd64.deb`
+- Restart nodeos with the snapshot file returned from the `create_snapshot` request above. Add the `--snapshot` argument along with any other existing arguments.
+  - `nodeos --snapshot snapshot-1323.....83c5.bin ...`
+  This `--snapshot` argument only needs to be given once on the first launch of a 5.x nodeos.
 
 ## Required Configuration Changes
 The following changes to configuration are required for nodes running Leap 5+ to function correctly.
