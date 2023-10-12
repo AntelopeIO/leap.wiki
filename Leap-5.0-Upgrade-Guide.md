@@ -28,6 +28,10 @@ The following changes to configuration are required for nodes running Leap 5+ to
 ### Confirm `max-nonprivileged-inline-action-size` is not set
 As of Leap v5.0.0, node operators MUST ensure the `max-nonprivileged-inline-action-size` parameter is not set in config.ini to allow nodeos to start.
 
+### Remove `max-scheduled-transaction-time-per-block-ms`
+As of Leap v5.0.0, node operators MUST ensure the `max-scheduled-transaction-time-per-block-ms` parameter is not set.
+- Remove `max-scheduled-transaction-time-per-block-ms`
+
 ## Recommended Configuration Changes
 The following changes to configuration are recommended for nodes running Leap 5+
 
