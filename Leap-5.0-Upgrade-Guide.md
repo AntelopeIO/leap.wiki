@@ -44,7 +44,12 @@ These updates are based on performance testing along with empirical data. In pro
 
 All read actions are performed in parrellel. For example`get_table_rows` rpc is run in parrallel inside the read window. For this reason the read-only time window needs to be bigger. Transactions are either read only or not read only. Transactions do not have read-only components.
 
-> Note:the read-only configuration changs apply only to Leap Versions 4.x and later.
+> Note:the read-only configuration changes apply only to Leap Versions 4.x and later.
+
+### Remove Prometheus Exporter Address
+- remove `prometheus-exporter-address` from config.ini
+
+This has been replaced with the new `prometheus` api endpoint category implemented as part of https://github.com/antelopeIO/leap/pull/1137
 
 ## New & Modified Options
 ### New commmand line options
