@@ -36,8 +36,7 @@ As of Leap v5.0.0, node operators MUST ensure the `max-scheduled-transaction-tim
 The following changes to configuration are recommended for nodes running Leap 5+
 
 ### Modify Transaction Time Windows
-- Remove `max-transaction-time`
-- Set `max-transaction-time1` to 151 (151ms)
+- Set `max-transaction-time` to 151 (151ms)
 - Set `read-only-read-window-time-us` to 165,000 (165ms)
 
 These updates are based on performance testing along with empirical data. In production environments, we have noticed cases of transactions exceeding the 30ms limit, and we recommend increasing the time window. `max-transaction-time` should be removed to allow enforcement of the transaction wall-clock deadline to be driven by the objective on-chain limit.
