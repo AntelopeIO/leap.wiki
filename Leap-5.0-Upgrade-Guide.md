@@ -1,7 +1,12 @@
 # Leap 5.0 Upgrade Guide
 
-## Deprecations
+## Deprecations & Removals
+
+### Deferred Transactions Removed
 Deferred Transactions were previously deprecated and have been removed. No new deferred transactions may be created. Existing deferred transactions, will be blocked from executing.
+
+### Get Block Header State Deprecated
+As of Leap v5.0.0 `v1/chain/get_block_header_state` is deprecated. It will be removed in Leap v6.0.0.
 
 ## Restart from Snapshot Required
 nodeos 5.0 must be restarted from a snapshot, or recovered from a full transaction sync due to structural changes to the state memory storage. Snapshots from any version of nodeos may be used to start a 5.0 node.
