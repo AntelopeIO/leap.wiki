@@ -30,12 +30,17 @@ Below are example steps for restarting from snapshot on ubuntu:
 ## Required Configuration Changes
 The following changes to configuration are required for nodes running Leap 5+ to function correctly.
 
-### Confirm `max-nonprivileged-inline-action-size` is not set
-As of Leap v5.0.0, node operators MUST ensure the `max-nonprivileged-inline-action-size` parameter is not set in config.ini to allow nodeos to start.
+### Unsupported Configuration Parameters
+As of Leap v5.0.0, node operators MUST ensure the following parameters are not set in config.ini to allow nodeos to start:
+- `max-nonprivileged-inline-action-size`
+- `max-scheduled-transaction-time-per-block-ms`
+- `cpu-effort-percent`
+- `last-block-cpu-effort-percent`
 
-### Remove `max-scheduled-transaction-time-per-block-ms`
-As of Leap v5.0.0, node operators MUST ensure the `max-scheduled-transaction-time-per-block-ms` parameter is not set.
-- Remove `max-scheduled-transaction-time-per-block-ms`
+### Unsupported Command Line Arguments
+As of Leap v5.0.0, node operators MUST ensure the following arguments are not provided at the command line to allow nodeos to start:
+- `produce-time-offset-us`
+- `last-block-time-offset-us`
 
 ## Recommended Configuration Changes
 The following changes to configuration are recommended for nodes running Leap 5+
