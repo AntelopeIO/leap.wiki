@@ -32,15 +32,12 @@ The following changes to configuration are required for nodes running Leap 5+ to
 
 ### Unsupported Configuration Parameters
 As of Leap v5.0.0, node operators MUST ensure the following parameters are not set in config.ini to allow nodeos to start:
-- `max-nonprivileged-inline-action-size`
-- `max-scheduled-transaction-time-per-block-ms`
 - `cpu-effort-percent`
 - `last-block-cpu-effort-percent`
-
-### Unsupported Command Line Arguments
-As of Leap v5.0.0, node operators MUST ensure the following arguments are not provided at the command line to allow nodeos to start:
-- `produce-time-offset-us`
 - `last-block-time-offset-us`
+- `max-nonprivileged-inline-action-size`
+- `max-scheduled-transaction-time-per-block-ms`
+- `produce-time-offset-us`
 
 ## Recommended Configuration Changes
 The following changes to configuration are recommended for nodes running Leap 5+
