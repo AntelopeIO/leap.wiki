@@ -33,11 +33,20 @@ The following changes to configuration are required for nodes running Leap 5+ to
 ### Unsupported Configuration Parameters
 As of Leap v5.0.0, node operators MUST ensure the following parameters are not set in config.ini to allow nodeos to start:
 - `cpu-effort-percent`
+- `disable-subjective-billing` (see "Enabling subjective billing for APIs and Block Relays" below)
 - `last-block-cpu-effort-percent`
 - `last-block-time-offset-us`
 - `max-nonprivileged-inline-action-size`
 - `max-scheduled-transaction-time-per-block-ms`
 - `produce-time-offset-us`
+
+### Enabling subjective billing for APIs and Block Relays
+APIs and Block Relays will need to enable subjective billing. The options have changed in Leap v5.0.0. Previously `disable-subjective-billing` could be set to false, but this option has been removed because it was redundant with the more specific options. To enable Subjective Billing, ensure that the following configuration values are set in config.ini:
+
+```
+disable-subjective-api-billing=false
+disable-subjective-p2p-billing=false
+```
 
 ## Recommended Configuration Changes
 The following changes to configuration are recommended for nodes running Leap 5+
