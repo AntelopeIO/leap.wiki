@@ -41,7 +41,7 @@ As of Leap v5.0.0, node operators MUST ensure the following parameters are not s
 - `produce-time-offset-us`
 
 ### Enabling subjective billing for APIs and Block Relays
-APIs and Block Relays will need to enable subjective billing. The options have changed in Leap v5.0.0. Previously `disable-subjective-billing` could be set to false, but this option has been removed because it was redundant with the more specific options. To enable Subjective Billing, ensure that the following configuration values are set in config.ini:
+APIs and Block Relays will need to enable subjective billing. Previously `disable-subjective-billing` could be set to false, but this option has been removed in Leap v5.0.0, because it was redundant with the more specific options. To enable Subjective Billing on a node running Leap v5.0.0, ensure that the following configuration values are set in config.ini:
 
 ```
 disable-subjective-api-billing=false
