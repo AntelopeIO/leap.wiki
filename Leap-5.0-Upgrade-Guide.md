@@ -31,14 +31,14 @@ Below are example steps for restarting from snapshot on ubuntu:
 The following changes to configuration are required for nodes running Leap 5+ to function correctly.
 
 ### Unsupported Configuration Parameters
-As of Leap v5.0.0, node operators MUST ensure the following parameters are not set in config.ini to allow nodeos to start:
+As of Leap v5.0.0, node operators MUST ensure the following parameters are NOT set in config.ini to allow nodeos to start:
 - `cpu-effort-percent`
-- `disable-subjective-billing` (see "Enabling subjective billing for APIs and Block Relays" below)
 - `last-block-cpu-effort-percent`
 - `last-block-time-offset-us`
+- `produce-time-offset-us`
 - `max-nonprivileged-inline-action-size`
 - `max-scheduled-transaction-time-per-block-ms`
-- `produce-time-offset-us`
+- `disable-subjective-billing` (see "Enabling subjective billing for APIs and Block Relays" below)
 
 ### Enabling subjective billing for APIs and Block Relays
 APIs and Block Relays will need to enable subjective billing. Previously `disable-subjective-billing` could be set to false, but this option has been removed in Leap v5.0.0, because it was redundant with the more specific options. To enable Subjective Billing on a node running Leap v5.0.0, ensure that the following configuration values are set in config.ini:
