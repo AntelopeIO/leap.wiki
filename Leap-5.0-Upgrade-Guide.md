@@ -78,6 +78,6 @@ This has been replaced with the new `prometheus` api endpoint category implement
 - Specify `--p2p-listen-endpoint` and `--p2p-server-address` multiple times
 - `sync-fetch-span` default changed from 100 to 1000
 - `disable-replay-opts` is automatically set to true if state history plugin is enabled. This option may be specified in a configuration file
-- `read-only-transaction-threads` can now be set to a max of 128
+- `read-only-threads` can now be set to a max of 128
 - `abi-serializer-max-time-ms` has been updated to limit time spent serializaing object on the main thread, and deserializing single objects on the HTTP threads. 
 - The default value of `http-max-response-time-ms` has been changed from 30ms to 15ms
