@@ -11,7 +11,7 @@ For deprecations prior to the release of Leap 3.1 please see https://github.com/
 | history_plugin | 2018/08/14 | [v1.2.0](https://github.com/EOSIO/eos/releases/tag/v1.2.0) | - | Leap v3.1.0 |                      state_history_plugin, trace_api_plugin |
 | mongo_db_plugin | 2019/04/29 | [v1.8.0-rc1](https://github.com/EOSIO/eos/releases/tag/v1.8.0-rc1) | - | Leap v3.1.0 |             state_history_plugin, trace_api_plugin |
 | wabt | 2019/04/29 | - | - | Mandel v3.0.0 | EOS VM (default in 3.0+) |
-| macOS support | -| - | - | Mandel v3.0.0 | [DUNE](https://github.com/AntelopeIO/DUNE)<br>(native macOS support now best-effort) |
+| macOS support | -| - | - | Mandel v3.0.0 | None<br>Native macOS support now best-effort |
 | cleos wast output | - | - | - | Mandel v3.1.0 | Use external tooling (wabt etc) |
 | `/v1/chain/abi_bin_to_json`, `/v1/chain/abi_json_to_bin` | 2022/06/15 | [v3.1.0-rc1](https://github.com/eosnetworkfoundation/mandel/releases/tag/v3.1.0-rc1) | 2023/04/23 | v4.0.0 | Use eosjs or other client side conversion |
 | `/v1/chain/send_transaction`, `/v1/chain/push_transaction`, `/v1/chain/push_transactions` | 2023/04/11 | [v4.0.0-rc3](https://github.com/eosnetworkfoundation/mandel/releases/tag/v3.1.0-rc1) | - | TBA | Use `send_transaction2` |
