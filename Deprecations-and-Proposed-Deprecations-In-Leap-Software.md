@@ -8,6 +8,7 @@ For deprecations prior to the release of Leap 3.1 please see https://github.com/
 -->
 | Feature| Date of Deprecation Notice | Deprecation Announcement Link | Date of Removal | Removal Version | Alternative to Consider |
 | --- | :---: | :---: | :---: | :---: | :---: |
+| count field in `get_table_by_scope` response | 2024/01/17 | [Issue #2091 - Count field in `get_table_by_scope` response - Deprecate in v6 and remove in v7](https://github.com/AntelopeIO/leap/issues/2091) | - | v7.0.0 |  |
 | history_plugin | 2018/08/14 | [v1.2.0](https://github.com/EOSIO/eos/releases/tag/v1.2.0) | - | Leap v3.1.0 |                      state_history_plugin, trace_api_plugin |
 | mongo_db_plugin | 2019/04/29 | [v1.8.0-rc1](https://github.com/EOSIO/eos/releases/tag/v1.8.0-rc1) | - | Leap v3.1.0 |             state_history_plugin, trace_api_plugin |
 | wabt | 2019/04/29 | - | - | Mandel v3.0.0 | EOS VM (default in 3.0+) |
