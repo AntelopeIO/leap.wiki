@@ -9,13 +9,13 @@ For deprecations prior to the release of Leap 3.1 please see https://github.com/
 | Feature| Date of Deprecation Notice | Deprecation Announcement Link | Date of Removal | Removal Version | Alternative to Consider |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | count field in `get_table_by_scope` response | 2024/01/17 | [Issue #2091 - Count field in `get_table_by_scope` response - Deprecate in v6 and remove in v7](https://github.com/AntelopeIO/leap/issues/2091) | - | v7.0.0 |  |
-| history_plugin | 2018/08/14 | [v1.2.0](https://github.com/EOSIO/eos/releases/tag/v1.2.0) | - | Leap v3.1.0 |                      state_history_plugin, trace_api_plugin |
-| mongo_db_plugin | 2019/04/29 | [v1.8.0-rc1](https://github.com/EOSIO/eos/releases/tag/v1.8.0-rc1) | - | Leap v3.1.0 |             state_history_plugin, trace_api_plugin |
-| wabt | 2019/04/29 | - | - | Mandel v3.0.0 | EOS VM (default in 3.0+) |
-| macOS support | -| - | - | Mandel v3.0.0 | None<br>Native macOS support now best-effort |
-| cleos wast output | - | - | - | Mandel v3.1.0 | Use external tooling (wabt etc) |
-| `/v1/chain/abi_bin_to_json`, `/v1/chain/abi_json_to_bin` | 2022/06/15 | [v3.1.0-rc1](https://github.com/eosnetworkfoundation/mandel/releases/tag/v3.1.0-rc1) | 2023/04/23 | v4.0.0 | Use [wharfkit](https://wharfkit.com/) or other client side conversion |
-| `/v1/chain/send_transaction`, `/v1/chain/push_transaction`, `/v1/chain/push_transactions` | 2023/04/11 | [v4.0.0-rc3](https://github.com/eosnetworkfoundation/mandel/releases/tag/v3.1.0-rc1) | - | TBA | Use `send_transaction2` |
+| history_plugin | 2018-08-14 | [v1.2.0](https://github.com/EOSIO/eos/releases/tag/v1.2.0) | 2022-08-23 | Leap v3.1.0 |                      state_history_plugin, trace_api_plugin |
+| mongo_db_plugin | 2019-04-29 | [v1.8.0-rc1](https://github.com/EOSIO/eos/releases/tag/v1.8.0-rc1) | 2022-08-23 | Leap v3.1.0 |             state_history_plugin, trace_api_plugin |
+| wabt | 2019-04-29 | - | 2022-01-31 | Mandel v3.0.0 | EOS VM (default in 3.0+) |
+| macOS support | -| - | 2022-01-31 | Mandel v3.0.0 | None<br>Native macOS support now best-effort |
+| cleos wast output | - | - | 2022-06-15 | Mandel v3.1.0 | Use external tooling (wabt etc) |
+| `/v1/chain/abi_bin_to_json`, `/v1/chain/abi_json_to_bin` | 2022-06-15 | [v3.1.0-rc1](https://github.com/eosnetworkfoundation/mandel/releases/tag/v3.1.0-rc1) | 2023-04-23 | v4.0.0 | Use [wharfkit](https://wharfkit.com/) or other client side conversion |
+| `/v1/chain/send_transaction`, `/v1/chain/push_transaction`, `/v1/chain/push_transactions` | 2023-04-11 | [v4.0.0-rc3](https://github.com/eosnetworkfoundation/mandel/releases/tag/v3.1.0-rc1) | - | TBA | Use `send_transaction2` |
 | Direct YubiHSM support | pre-3.1.0 | [issue 110](https://github.com/eosnetworkfoundation/mandel/issues/110) | - | v4.0.0 | none at   current time;<br>could continue to use old keosd with feature |
 | `private-key` nodeos config | pre-1.0.0 | [notice present in 1.0.0 nodeos](https://github.com/EOSIO/eos/blob/v1.0.0/plugins/producer_plugin/producer_plugin.cpp#L422) | - | TBA | `signature-provider` nodeos config |
 | HTTPS in nodeos and keosd | 2022/10/07 | [v3.2.0-rc1](https://github.com/AntelopeIO/leap/releases/tag/v3.2.0-rc1) | - | v4.0.0 | Reverse proxy |
